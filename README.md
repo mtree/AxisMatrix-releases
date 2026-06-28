@@ -1,2 +1,2 @@
 # AxisMatrix-releases
-Public Velopack update feed for AxisMatrix (app source is private)
+Public update feed for AxisMatrix
